@@ -7,3 +7,5 @@ challenges:
   - id: docker
     name: docker
     image: prathamgupta36/nix-doesnt-work
+  - id: nice-list
+    name: Checking it twice
